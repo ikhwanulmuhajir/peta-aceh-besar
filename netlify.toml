@@ -1,0 +1,4 @@
+# Static site: self-contained HTML pages at the repository root, no build step.
+[build]
+  publish = "."
+  command = ""
